@@ -13,7 +13,8 @@ tests first, secure role-based access, email updates that are retried if sending
 fails, and a clean GitHub workflow of issues, pull requests, CI checks and tagged
 releases.
 
-**Status:** Setting up the repository. Nothing is deployed yet.
+**Status:** Repository setup is complete (project, issues, template, milestones).
+            Working in progress on v0.1.0 (Skeleton, database, CI/CD, health check)
 
 
 ## Roadmap
@@ -30,6 +31,18 @@ Progress is tracked in this repository's milestones and project board.
 | v1.0.0 | Go-live |
 
 ## Planned stack
-.NET 10 (ASP.NET Core) · React and TypeScript · SQL Server · EF Core ·
-ASP.NET Core Identity · xUnit · Testcontainers · Playwright ·
-GitHub Actions · Azure free tier
+| Area | Technology |
+| --- | --- |
+| Back end | .NET 10 (LTS), ASP.NET Core |
+| Architecture | Modular monolith, light Clean Architecture |
+| Front end | React and TypeScript |
+| Database | SQL Server (Azure SQL), EF Core |
+| Auth | ASP.NET Core Identity, secure cookies |
+| Email | HTTP API provider behind `IEmailSender`, outbox |
+| Payments | Simulator behind `IPaymentGateway` |
+| Unit tests | xUnit |
+| Integration tests | WebApplicationFactory, Testcontainers |
+| End-to-end tests | Playwright |
+| CI/CD | GitHub Actions, OIDC login to Azure |
+| Hosting | Azure App Service F1, free Azure SQL offer |
+| Repo hygiene | Dependabot, CodeQL, secret scanning |
