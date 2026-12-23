@@ -10,6 +10,7 @@ public class ArchitectureTests
         var references = typeof(DomainAssembly).Assembly.GetReferencedAssemblies().Select(a => a.Name);
         Assert.DoesNotContain("Courier.Infrastructure", references);
         Assert.DoesNotContain("Courier.Application", references);
+        Assert.DoesNotContain("Courier.Web", references);
 
         Assert.DoesNotContain(references, name =>
     name!.StartsWith("Microsoft.EntityFrameworkCore") ||
