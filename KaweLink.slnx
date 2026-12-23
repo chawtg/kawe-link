@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Courier.Application/Courier.Application.csproj" />
+    <Project Path="src/Courier.Domain/Courier.Domain.csproj" />
+    <Project Path="src/Courier.Infrastructure/Courier.Infrastructure.csproj" />
+    <Project Path="src/Courier.Web/Courier.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Courier.Domain.Tests/Courier.Domain.Tests.csproj" />
+    <Project Path="tests/Courier.Integration.Tests/Courier.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
